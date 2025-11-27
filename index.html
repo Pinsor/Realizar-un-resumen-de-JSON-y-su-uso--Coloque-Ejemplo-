@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON - Explicación Completa y Ejemplos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <h1 class="title">JSON – Explicación Completa, Historia, Uso, Ejemplos y Aplicaciones</h1>
+        <p class="subtitle">Guía completa del formato más usado para intercambio de datos</p>
+    </div>
+</header>
+
+<main class="container main-content">
+
+    <!-- INTRODUCCIÓN -->
+    <section class="content-section">
+        <h2>¿Qué es JSON?</h2>
+        <p>
+            JSON (JavaScript Object Notation) es un formato sencillo, rápido y ligero para almacenar e intercambiar datos.
+            Actualmente es el estándar más utilizado en APIs, sistemas web, servicios móviles y bases de datos NoSQL.
+        </p>
+        <p>
+            Fue creado por <strong>Douglas Crockford</strong> y se popularizó por su simplicidad en comparación con XML,
+            siendo adoptado rápidamente por plataformas como Google, Facebook, Twitter y miles de servicios web.
+        </p>
+
+        <h3>Características principales</h3>
+        <ul>
+            <li>Fácil de leer para humanos y máquinas.</li>
+            <li>Compatible con cualquier lenguaje de programación.</li>
+            <li>Ideal para aplicaciones web, móviles y microservicios.</li>
+            <li>Basado en estructuras de datos simples.</li>
+            <li>Puede representar datos complejos de forma ordenada.</li>
+            <li>Ligero, lo que reduce el tráfico en redes.</li>
+        </ul>
+    </section>
+
+    <!-- HISTORIA -->
+    <section class="content-section">
+        <h2>Historia de JSON</h2>
+        <p>
+            JSON fue propuesto en 2001 por Douglas Crockford como una alternativa más simple y clara a XML.
+            En 2013, JSON se estandarizó oficialmente como <strong>ECMA-404</strong> y posteriormente como <strong>RFC 8259</strong>.
+        </p>
+        <p>
+            Hoy en día es el formato dominante para intercambio de datos en internet gracias a su sencillez.
+        </p>
+    </section>
+
+    <!-- ESTRUCTURA -->
+    <section class="content-section">
+        <h2>Estructura de JSON</h2>
+
+        <h3>JSON se compone de:</h3>
+        <ul>
+            <li><strong>Objetos:</strong> pares clave/valor dentro de llaves { }</li>
+            <li><strong>Arreglos:</strong> listas dentro de corchetes [ ]</li>
+            <li><strong>Tipos primitivos:</strong> string, number, boolean, null</li>
+        </ul>
+
+        <h3>Ejemplo de estructura básica</h3>
+        <div class="code-container">
+            {
+                "persona": {
+                    "nombre": "Luis Fernandez",
+                    "edad": 30,
+                    "activo": true,
+                    "intereses": ["música", "viajes", "programación"]
+                }
+            }
+        </div>
+    </section>
+
+    <!-- TIPOS DE DATOS -->
+    <section class="content-section">
+        <h2>Tipos de Datos en JSON</h2>
+
+        <ul>
+            <li><strong>String:</strong> "Hola mundo"</li>
+            <li><strong>Number:</strong> 24, 3.14</li>
+            <li><strong>Boolean:</strong> true o false</li>
+            <li><strong>null:</strong> valor vacío</li>
+            <li><strong>Array:</strong> ["rojo", "verde"]</li>
+            <li><strong>Object:</strong> {"clave": "valor"}</li>
+        </ul>
+    </section>
+
+    <!-- EJEMPLOS AVANZADOS -->
+    <section class="content-section">
+        <h2>Ejemplos Avanzados de JSON</h2>
+
+        <h3>1. Información de una tienda</h3>
+        <div class="code-container">
+            {
+                "tienda": {
+                    "nombre": "TechZone",
+                    "ubicacion": "Madrid",
+                    "productos": [
+                        { "id": 1, "nombre": "Laptop", "precio": 999.99 },
+                        { "id": 2, "nombre": "Teclado", "precio": 49.90 }
+                    ],
+                    "abierto": true
+                }
+            }
+        </div>
+
+        <h3>2. Ejemplo con anidación profunda</h3>
+        <div class="code-container">
+            {
+                "universidad": {
+                    "nombre": "UNETEC",
+                    "carreras": [
+                        {
+                            "nombre": "Ingeniería en Software",
+                            "materias": [
+                                {
+                                    "nombre": "Programación I",
+                                    "profesor": "Ana Ruiz",
+                                    "horarios": ["Lunes", "Miércoles"]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        </div>
+
+        <h3>3. Ejemplo de API real (como el de Twitter)</h3>
+        <div class="code-container">
+            {
+                "tweet": {
+                    "id": 9823451,
+                    "usuario": "@DanteDev",
+                    "likes": 120,
+                    "retweets": 30,
+                    "contenido": "Aprendiendo JSON con ChatGPT!",
+                    "hashtags": ["#JSON", "#Programación", "#Web"]
+                }
+            }
+        </div>
+    </section>
+
+    <!-- USOS AMPLIOS -->
+    <section class="content-section">
+        <h2>¿Dónde se usa JSON?</h2>
+
+        <div class="example-grid">
+            <div class="example-card"><h3>APIs REST</h3><p>Se usa para enviar respuestas a clientes.</p></div>
+            <div class="example-card"><h3>Aplicaciones móviles</h3><p>Para consultar datos de servidores.</p></div>
+            <div class="example-card"><h3>Bases de datos NoSQL</h3><p>MongoDB usa documentos JSON-like.</p></div>
+            <div class="example-card"><h3>Configuraciones</h3><p>Archivos como package.json.</p></div>
+            <div class="example-card"><h3>Videojuegos</h3><p>Para registros, niveles, personajes.</p></div>
+            <div class="example-card"><h3>Microservicios</h3><p>Intercambio de datos entre servicios.</p></div>
+        </div>
+    </section>
+
+    <!-- JSON vs OTROS FORMATOS -->
+    <section class="content-section">
+        <h2>Comparación: JSON vs XML vs YAML</h2>
+
+        <table class="comparison-table">
+            <tr><th>Formato</th><th>Ventajas</th><th>Desventajas</th></tr>
+
+            <tr>
+                <td><strong>JSON</strong></td>
+                <td>Ligero, rápido, fácil de usar</td>
+                <td>No permite comentarios</td>
+            </tr>
+
+            <tr>
+                <td><strong>XML</strong></td>
+                <td>Muy estructurado y validable</td>
+                <td>Extenso y complicado</td>
+            </tr>
+
+            <tr>
+                <td><strong>YAML</strong></td>
+                <td>Más legible para humanos</td>
+                <td>Puede ser confuso por indentación</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- ERRORES COMUNES -->
+    <section class="content-section">
+        <h2>Errores comunes al usar JSON</h2>
+
+        <ul>
+            <li>Olvidar comillas dobles en claves o strings.</li>
+            <li>Colocar comas al final de listas.</li>
+            <li>Usar comentarios (JSON no los permite).</li>
+            <li>Tipos incorrectos en valores.</li>
+            <li>No validar la estructura antes de enviarla.</li>
+        </ul>
+
+        <h3>Ejemplo de error común</h3>
+        <div class="code-container">
+            {
+                nombre: "Luis"   // ERROR: faltan comillas
+            }
+        </div>
+    </section>
+
+    <!-- BUENAS PRÁCTICAS -->
+    <section class="content-section">
+        <h2>Buenas Prácticas al Usar JSON</h2>
+
+        <ul>
+            <li>Usa nombres de claves claros y cortos.</li>
+            <li>Valida el JSON antes de enviarlo.</li>
+            <li>No incluyas datos innecesarios.</li>
+            <li>Evita anidaciones excesivas.</li>
+            <li>Usa JSON Schema para validar estructuras.</li>
+        </ul>
+    </section>
+
+    <!-- JSON SCHEMA -->
+    <section class="content-section">
+        <h2>Validación con JSON Schema</h2>
+
+        <p>
+            JSON Schema permite definir reglas de validación para asegurar que los datos enviados a una API 
+            cumplan la estructura correcta.
+        </p>
+
+        <h3>Ejemplo de JSON Schema</h3>
+        <div class="code-container">
+            {
+                "type": "object",
+                "properties": {
+                    "nombre": { "type": "string" },
+                    "edad": { "type": "number" }
+                },
+                "required": ["nombre"]
+            }
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2025 — Todos los derechos reservados</p>
+    </div>
+</footer>
+
+</body>
+</html>
